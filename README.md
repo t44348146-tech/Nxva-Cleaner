@@ -23,12 +23,10 @@ Works on Windows 10 and 11. No other installs needed.
 
 ## Good to know
 
-- Virus detection is done by Microsoft Defender. Nxva Cleaner is not a replacement for antivirus.
 - No software can block everything. The guard only watches your Downloads folder.
 - Clicking No on a download deletes it. Detected threats are deleted automatically.
 - Strict protection can block some mods and older programs. Undo it in **Tools**.
 - Closing the window keeps the app running. To stop it, use **Tools > Quit completely**.
-- Your internet provider decides whether your public IP changes.
 
 ## Privacy
 
